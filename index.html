@@ -904,19 +904,20 @@
     max-width: 280px;
   }
 
-  .footer-col h4 {
+  .footer-col-title {
     font-size: 0.68rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--gold);
     margin-bottom: 1rem;
+    font-weight: 600;
   }
 
   .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
 
   .footer-col ul a {
     font-size: 0.82rem;
-    color: oklch(55% 0.005 247.858);
+    color: oklch(72% 0.005 247.858);
     text-decoration: none;
     transition: color 0.2s;
   }
@@ -945,7 +946,7 @@
 
   .footer-copy {
     font-size: 0.72rem;
-    color: oklch(35% 0.005 247.858);
+    color: oklch(70% 0.005 247.858);
   }
 
   .footer-copy a { color: var(--gold); text-decoration: none; }
@@ -960,7 +961,7 @@
     display: flex;
     align-items: center;
     gap: 0.65rem;
-    color: oklch(55% 0.005 247.858);
+    color: oklch(72% 0.005 247.858);
     text-decoration: none;
     font-size: 0.85rem;
     transition: color 0.2s;
@@ -1050,6 +1051,7 @@
 <!-- ══════════════════════════════════
      HERO
 ══════════════════════════════════ -->
+<main>
 <section id="hero" aria-label="Barbershop w Białymstoku City Styles – strzyżenie i broda">
   <div class="hero-noise"></div>
   <div class="hero-line"></div>
@@ -1437,6 +1439,7 @@
   </script>
 </section>
 
+</main>
 
 <!-- ══════════════════════════════════
      FOOTER
@@ -1452,7 +1455,7 @@
     </div>
 
     <div class="footer-col">
-      <h4>Nawigacja</h4>
+      <p class="footer-col-title">Nawigacja</p>
       <ul>
         <li><a href="#uslugi">Usługi & Ceny</a></li>
         <li><a href="#barberzy">Nasi Barberzy</a></li>
@@ -1464,7 +1467,7 @@
     </div>
 
     <div class="footer-col">
-      <h4>Social Media</h4>
+      <p class="footer-col-title">Social Media</p>
       <div class="footer-social">
         <a href="https://www.instagram.com/barbershop_city_styles/" target="_blank" rel="noopener" class="social-link">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
